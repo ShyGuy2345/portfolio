@@ -1,0 +1,204 @@
+<title>Shaya Loorkhoor-Karim</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: one narrow column, hairline-separated sections, mono labels like a file index. Dark only, by request. */
+:root {
+  --bg: #0f141d;
+  --surface: #161d2a;
+  --line: #263044;
+  --fg: #e7ebf3;
+  --muted: #98a3b8;
+  --accent: #9db4ff;
+  --signal: #f2c36b;
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding-block: 8px 56px;
+  padding-left: max(18px, env(safe-area-inset-left, 0px));
+  padding-right: max(18px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 720px; margin: 0 auto; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.label { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+header { padding: 44px 0 36px; border-bottom: 1px solid var(--line); }
+.status { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--signal); }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.04; letter-spacing: -.02em; margin: 0 0 14px; text-wrap: balance; }
+.role { font-family: var(--font-display); font-size: 1.15rem; color: var(--accent); margin: 0 0 18px; }
+.intro { color: var(--fg); max-width: 60ch; margin: 0; }
+.intro + .intro { margin-top: 12px; color: var(--muted); }
+
+section { padding: 36px 0; border-bottom: 1px solid var(--line); }
+h2 { font-family: var(--font-display); font-size: 1.5rem; margin: 6px 0 22px; letter-spacing: -.01em; }
+
+.project { padding: 22px 0; border-top: 1px solid var(--line); }
+.project:first-of-type { border-top: 0; padding-top: 4px; }
+.project h3 { font-family: var(--font-display); font-size: 1.25rem; margin: 0 0 4px; }
+.project p { margin: 10px 0 0; color: var(--fg); }
+.project ul { margin: 10px 0 0; padding-left: 20px; color: var(--muted); }
+.project li { margin: 4px 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.tag { font-family: var(--font-mono); font-size: 12px; color: var(--muted); border: 1px solid var(--line); padding: 3px 9px; border-radius: 999px; }
+.link { display: inline-block; margin-top: 14px; font-weight: 500; }
+
+.skills { display: grid; gap: 18px; grid-template-columns: 1fr; }
+.skills dt { margin: 0 0 4px; }
+.skills dd { margin: 0; color: var(--fg); }
+
+.edu { list-style: none; margin: 0; padding: 0; }
+.edu li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.edu li:first-child { border-top: 0; padding-top: 0; }
+.edu .when { font-family: var(--font-mono); font-size: 13px; color: var(--muted); white-space: nowrap; }
+.edu .what { min-width: 0; }
+.edu small { display: block; color: var(--muted); }
+
+.contact-list { display: grid; gap: 10px; }
+.contact-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.contact-row .label { margin-bottom: 2px; }
+.contact-row .val { min-width: 0; overflow-wrap: anywhere; font-weight: 500; user-select: all; }
+.copy { flex: none; font-family: var(--font-mono); font-size: 12px; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+.copy:hover { border-color: var(--accent); color: var(--accent); }
+.note { color: var(--muted); font-size: 14px; margin: 16px 0 0; }
+footer { padding-top: 28px; color: var(--muted); font-size: 13px; }
+
+@media (min-width: 640px) {
+  .skills { grid-template-columns: 180px 1fr; gap: 14px 24px; }
+  .skills dt { margin: 3px 0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .copy { transition: color .15s, border-color .15s; }
+}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="status label"><span class="dot" aria-hidden="true"></span>Open to graduate roles</div>
+    <h1>Shaya Loorkhoor-Karim</h1>
+    <p class="role">Software and data graduate</p>
+    <p class="intro">I graduated in 2026 with a BSc (Hons) in Applied Computer Science from Anglia Ruskin University. I build database-driven web apps, data analyses and a local AI assistant, and I am looking for a junior software or data role in the UK.</p>
+    <p class="intro">I am from Trinidad and Tobago and would need Skilled Worker visa sponsorship.</p>
+  </header>
+
+  <section id="projects">
+    <div class="label">Selected work</div>
+    <h2>Projects</h2>
+
+    <article class="project">
+      <h3>Jarvis</h3>
+      <div class="label">Python / local AI assistant</div>
+      <p>A voice-enabled assistant that runs on my own computer. It can use tools, remember things between sessions, and asks for my approval before it takes any action that changes something.</p>
+      <ul>
+        <li>Memory stored in SQLite and searched by meaning</li>
+        <li>Speech in and out, with a typed approval step for risky actions</li>
+        <li>60 automated tests, an evaluation suite and a CI pipeline on GitHub Actions</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">SQLite</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span></div>
+      <a class="link" href="https://github.com/ShyGuy2345/jarvis-assistant" target="_blank" rel="noopener">View code on GitHub &rarr;</a>
+    </article>
+
+    <article class="project">
+      <h3>FootNetTT</h3>
+      <div class="label">PHP, MySQL / full-stack web app</div>
+      <p>An online football jersey store for the Trinidad and Tobago market. It is the project I spent the most time on.</p>
+      <ul>
+        <li>Products load from a MySQL database into league pages</li>
+        <li>User registration, login and sessions, plus a separate admin panel</li>
+        <li>Shopping cart with size selection; out-of-stock items are disabled automatically</li>
+        <li>Output escaping to prevent XSS</li>
+      </ul>
+      <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span></div>
+    </article>
+
+    <article class="project">
+      <h3>Premier League 2025/26 analysis</h3>
+      <div class="label">Python, SQL, dbt, Power BI / data analysis</div>
+      <p>Using 380 match records, I showed that home teams won 42.6% of matches against 30.0% for away teams, and rebuilt the full league table to match the official final standings.</p>
+      <ul>
+        <li>Power BI dashboard of goals scored and conceded at home by team</li>
+        <li>dbt and DuckDB project with staging and mart models and 9 data tests</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">Power BI</span></div>
+      <a class="link" href="https://github.com/ShyGuy2345/premier-league-home-goals" target="_blank" rel="noopener">View code on GitHub &rarr;</a>
+    </article>
+  </section>
+
+  <section id="skills">
+    <div class="label">What I work with</div>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt class="label">Languages</dt><dd>Python, C++, SQL, PHP, JavaScript, HTML, CSS</dd>
+      <dt class="label">Web and databases</dt><dd>PHP/MySQL, relational design, normalisation, JOINs, data modelling</dd>
+      <dt class="label">Data and AI</dt><dd>Power BI, dbt, DuckDB, pandas, NumPy, matplotlib, machine learning foundations, statistics</dd>
+      <dt class="label">Networks and security</dt><dd>TCP/IP, cloud service models, risk assessment, access control, data protection</dd>
+    </dl>
+  </section>
+
+  <section id="education">
+    <div class="label">Where I studied</div>
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><span class="what">BSc (Hons) Applied Computer Science<small>Anglia Ruskin University, via SAM</small></span><span class="when">2025 &ndash; 2026</span></li>
+      <li><span class="what">NCC Level 5 Diploma in Computing with Business Management<small>SAM</small></span><span class="when">2024 &ndash; 2025</span></li>
+      <li><span class="what">NCC Level 4 Diploma in Computing with Business Management<small>SAM</small></span><span class="when">2023 &ndash; 2024</span></li>
+      <li><span class="what">L3 Diploma in Business and Law<small>SAM</small></span><span class="when">2023</span></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <div class="label">Get in touch</div>
+    <h2>Contact</h2>
+    <div class="contact-list">
+      <div class="contact-row">
+        <div style="min-width:0"><div class="label">Email</div><div class="val">kshaya850@gmail.com</div></div>
+        <button class="copy" type="button" data-copy="kshaya850@gmail.com">Copy</button>
+      </div>
+      <div class="contact-row">
+        <div style="min-width:0"><div class="label">Phone</div><div class="val">+1 (868) 297-6094</div></div>
+        <button class="copy" type="button" data-copy="+1 (868) 297-6094">Copy</button>
+      </div>
+      <div class="contact-row">
+        <div style="min-width:0"><div class="label">LinkedIn</div><div class="val"><a href="https://www.linkedin.com/in/shaya-karim-a0696040a/" target="_blank" rel="noopener">Shaya Karim on LinkedIn</a></div></div>
+      </div>
+      <div class="contact-row">
+        <div style="min-width:0"><div class="label">GitHub</div><div class="val"><a href="https://github.com/ShyGuy2345" target="_blank" rel="noopener">github.com/ShyGuy2345</a></div></div>
+      </div>
+    </div>
+    <p class="note">Based in Princes Town, Trinidad. Available to relocate to the UK with visa sponsorship.</p>
+  </section>
+
+  <footer>&copy; 2026 Shaya Loorkhoor-Karim</footer>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.getAttribute('data-copy');
+    var done = function () { var old = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = old; }, 1500); };
+    var fallback = function () {
+      var val = btn.parentNode.querySelector('.val');
+      var r = document.createRange(); r.selectNodeContents(val);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected';
+      setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+    };
+    try {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } catch (e) { fallback(); }
+  });
+});
+</script>
