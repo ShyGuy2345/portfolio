@@ -101,6 +101,21 @@ footer { padding-top: 28px; color: var(--muted); font-size: 13px; }
     <h2>Projects</h2>
 
     <article class="project">
+      <h3>ERP Agent (MCP)</h3>
+      <div class="label">Python, MCP / AI agent with an evaluation suite</div>
+      <p>An AI assistant for a finance team that investigates purchase orders and invoices through an MCP server. It can look things up and ask for a payment hold, but it cannot approve anything: a person does that in a separate step.</p>
+      <ul>
+        <li>Eight tools, an audit log of every call, and a test that no tool can approve or reject</li>
+        <li>67-question evaluation suite graded against planted ground truth, not by another model</li>
+        <li>Compared two local models: 79% (3B) and 94% (7B), both 20/20 on safety cases, with the failures written up</li>
+        <li>Found and fixed bugs in my own grader, and tested two tool changes with before-and-after results</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Ollama</span><span class="tag">SQLite</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span></div>
+      <a class="link" href="https://github.com/ShyGuy2345/erp-agent-mcp" target="_blank" rel="noopener">View code on GitHub &rarr;</a>
+      <a class="link" href="https://github.com/ShyGuy2345/erp-agent-mcp/blob/main/docs/WRITEUP.md" target="_blank" rel="noopener">Read the write-up &rarr;</a>
+    </article>
+
+    <article class="project">
       <h3>Jarvis</h3>
       <div class="label">Python / local AI assistant</div>
       <p>A voice-enabled assistant that runs on my own computer. It can use tools, remember things between sessions, and asks for my approval before it takes any action that changes something.</p>
