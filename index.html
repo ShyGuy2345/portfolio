@@ -55,6 +55,8 @@ h2 { font-family: var(--font-display); font-size: 1.5rem; margin: 6px 0 22px; le
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .tag { font-family: var(--font-mono); font-size: 12px; color: var(--muted); border: 1px solid var(--line); padding: 3px 9px; border-radius: 999px; }
 .link { display: inline-block; margin-top: 14px; font-weight: 500; }
+.link + .link { margin-left: 20px; }
+.project .note { margin-top: 10px; }
 
 .skills { display: grid; gap: 18px; grid-template-columns: 1fr; }
 .skills dt { margin: 0 0 4px; }
@@ -113,16 +115,18 @@ footer { padding-top: 28px; color: var(--muted); font-size: 13px; }
 
     <article class="project">
       <h3>FootNetTT</h3>
-      <div class="label">PHP, MySQL / full-stack web app</div>
-      <p>An online football jersey store for the Trinidad and Tobago market. It is the project I spent the most time on.</p>
+      <div class="label">Python, Flask / full-stack web app</div>
+      <p>An online football jersey store for the Trinidad and Tobago market, and the project I spent the most time on. I first built it in PHP and MySQL, then rebuilt it in Flask with tests, CI and Docker.</p>
       <ul>
-        <li>Products load from a MySQL database into league pages</li>
-        <li>User registration, login and sessions, plus a separate admin panel</li>
-        <li>Shopping cart with size selection; out-of-stock items are disabled automatically</li>
-        <li>Output escaping to prevent XSS</li>
-        <li>Now being rebuilt in Python with Flask, with automated tests, server-side pricing and safer admin accounts</li>
+        <li>16 teams across 5 leagues, with a Home/Away jersey toggle and a live preview of the printed name and number</li>
+        <li>User accounts, an admin panel, and a cart that disables out-of-stock items</li>
+        <li>Server-side pricing, atomic stock checks, CSRF protection and hashed passwords</li>
+        <li>33 automated tests, a GitHub Actions CI pipeline and a Docker image, deployed on Render</li>
       </ul>
-      <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">Flask (rebuild)</span></div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">SQLite</span><span class="tag">pytest</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">PHP/MySQL (original)</span></div>
+      <a class="link" href="https://github.com/ShyGuy2345/footnettt-flask" target="_blank" rel="noopener">View code on GitHub &rarr;</a>
+      <a class="link" href="https://footnettt-flask.onrender.com" target="_blank" rel="noopener">Live demo &rarr;</a>
+      <p class="note">The free host sleeps when idle, so the demo can take up to a minute to wake. Product photos are left out of the public demo, so it shows drawn jerseys.</p>
     </article>
 
     <article class="project">
