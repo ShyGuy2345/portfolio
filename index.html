@@ -116,6 +116,20 @@ footer { padding-top: 28px; color: var(--muted); font-size: 13px; }
     </article>
 
     <article class="project">
+      <h3>Gesture Click</h3>
+      <div class="label">Python, MediaPipe, OpenCV / hand-tracking mouse</div>
+      <p>A mouse you control with your hand and a webcam. The cursor follows your palm, touching your thumb to your index finger left-clicks, and holding the pinch while you move drags.</p>
+      <ul>
+        <li>Follows the palm instead of the fingertip, so the cursor does not jump when you click</li>
+        <li>Locks the cursor during a pinch, which fixed clicks turning into tiny drags when my hand shook</li>
+        <li>Releases the button if the hand leaves the camera, and starts in a preview mode with no real clicks</li>
+        <li>Gesture logic is separate from the camera code, with 18 unit tests</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">MediaPipe</span><span class="tag">OpenCV</span><span class="tag">pytest</span></div>
+      <a class="link" href="https://github.com/ShyGuy2345/gesture-click" target="_blank" rel="noopener">View code on GitHub &rarr;</a>
+    </article>
+
+    <article class="project">
       <h3>Jarvis</h3>
       <div class="label">Python / local AI assistant</div>
       <p>A voice-enabled assistant that runs on my own computer. It can use tools, remember things between sessions, and asks for my approval before it takes any action that changes something.</p>
